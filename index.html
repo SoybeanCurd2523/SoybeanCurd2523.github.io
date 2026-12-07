@@ -4,6 +4,17 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jehyeon Park</title>
+  <meta name="description" content="Robotics control engineer working on real-time nonlinear MPC, trajectory optimization, and embedded deployment on robot hardware. M.S. at GIST, graduating Feb. 2027.">
+  <link rel="canonical" href="https://soybeancurd2523.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://soybeancurd2523.github.io/">
+  <meta property="og:title" content="Jehyeon Park">
+  <meta property="og:description" content="Robotics control engineer working on real-time nonlinear MPC, trajectory optimization, and embedded deployment on robot hardware. M.S. at GIST, graduating Feb. 2027.">
+  <meta property="og:image" content="https://soybeancurd2523.github.io/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%239b1c1c'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-size='44' font-weight='700' text-anchor='middle' fill='%23fbfaf6'%3EJ%3C/text%3E%3C/svg%3E">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
@@ -41,6 +52,7 @@
     h1 { margin: 0 0 12px; font-size: 2.8rem; font-weight: 600; letter-spacing: -0.01em; line-height: 1.15; }
     header p { margin: 0; color: var(--muted); }
     header .mail { margin-top: 14px; color: var(--text); }
+    header .mail a + a { margin-left: 24px; }
 
     h2 {
       margin: 0 0 18px;
@@ -55,10 +67,22 @@
     .entry .when { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
     .entry .where { grid-column: 1 / -1; color: var(--muted); font-style: italic; }
 
-    ol { list-style: none; margin: 0; padding: 0; counter-reset: pub 5; }
-    ol li { counter-increment: pub -1; position: relative; padding-left: 40px; margin-bottom: 22px; }
+    .tagline { margin: 0 0 14px; font-size: 1.15rem; color: var(--text); }
+
+    .skills { display: grid; grid-template-columns: 140px 1fr; gap: 8px 24px; margin: 0; }
+    .skills dt { font-weight: 600; }
+    .skills dd { margin: 0; color: var(--muted); }
+
+    .proj-title { margin: 0; font-weight: 600; }
+    .proj ul { margin: 10px 0 0; padding-left: 20px; }
+    .proj li { margin-bottom: 6px; }
+
+    h3 { margin: 28px 0 12px; font-size: 1.05rem; font-weight: 600; }
+    h2 + h3 { margin-top: 0; }
+    ol { list-style: none; margin: 0; padding: 0; }
+    ol li { position: relative; padding-left: 48px; margin-bottom: 22px; }
     ol li::before {
-      content: "[" counter(pub) "]";
+      content: "[" attr(data-n) "]";
       position: absolute; left: 0; top: 0;
       color: var(--muted);
       font-variant-numeric: tabular-nums;
@@ -74,6 +98,8 @@
       .page { padding-top: 56px; }
       h1 { font-size: 2.2rem; }
       .entry { grid-template-columns: 1fr; }
+      .skills { grid-template-columns: 1fr; gap: 2px; }
+      .skills dd { margin-bottom: 10px; }
     }
   </style>
 </head>
@@ -81,50 +107,37 @@
 <div class="page">
   <header>
     <h1>Jehyeon Park</h1>
-    <p>M.S. student, Department of Mechanical and Robotics Engineering</p>
+    <p class="tagline">Robotics control engineer working on real-time nonlinear MPC, trajectory optimization, and embedded deployment on robot hardware.</p>
+    <p>M.S. student (graduating Feb. 2027), Department of Mechanical and Robotics Engineering</p>
     <p>Gwangju Institute of Science and Technology (GIST), Republic of Korea</p>
-    <p class="mail">jehyeon3714 [at] gm.gist.ac.kr</p>
+    <p class="mail"><a href="mailto:jehyeon3714@gm.gist.ac.kr">jehyeon3714@gm.gist.ac.kr</a><a href="https://www.linkedin.com/in/jehyeon-park/">LinkedIn</a></p>
   </header>
 
   <section>
-    <h2>Education</h2>
-    <div class="entry">
-      <span>M.S., Mechanical and Robotics Engineering</span><span class="when">2025 to present</span>
-      <span class="where">Gwangju Institute of Science and Technology (GIST), Gwangju, Korea</span>
-    </div>
-    <div class="entry">
-      <span>B.S., Mechanical Engineering</span><span class="when">2018 to 2024</span>
-      <span class="where">Kookmin University, Seoul, Korea</span>
-    </div>
+    <h2>Skills</h2>
+    <dl class="skills">
+      <dt>Control</dt>
+      <dd>Nonlinear MPC, trajectory optimization, physics simulation</dd>
+      <dt>Programming</dt>
+      <dd>C, C++, Python</dd>
+      <dt>Hardware</dt>
+      <dd>Embedded real-time control, CAN communication, BLDC motor control</dd>
+    </dl>
   </section>
 
   <section>
-    <h2>Publications</h2>
-    <ol>
-      <li>
-        <span class="t">Real-Time NMPC with a Task-Phase-Parameterized Reference for Disturbance-Resilient Upper-Limb Exoskeleton Assistance.</span>
-        <span class="a"><b>Jehyeon Park</b> and Pilwon Hur.</span>
-        <span class="v">International Conference on Robot Intelligence Technology and Applications (RiTA 2026), Daejeon, Korea, Dec. 2026.</span>
-      </li>
-      <li>
-        <span class="t">Multi-Waypoint ADL Trajectory Optimization and Backtracking-Based Selection for a 3-DoF Upper-Limb Rehabilitation Exoskeleton.</span>
-        <span class="a"><b>Jehyeon Park</b> and Pilwon Hur.</span>
-        <span class="v">Proc. 41st ICROS Annual Conference, pp. 209–210, Jul. 2026 (in Korean).</span>
-        <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12952249">DBpia</a>
-      </li>
-      <li>
-        <span class="t">Design and Trajectory Tracking Control of a Customizable Active Prosthesis Leg.</span>
-        <span class="a">Myeongju Cha, Hyeon Cho, Laeheon Kim, <b>Jehyeon Park</b>, and Pilwon Hur.</span>
-        <span class="v">Proc. 40th ICROS Annual Conference, pp. 209–210, Jun. 2025 (in Korean).</span>
-        <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12313252">DBpia</a>
-      </li>
-      <li>
-        <span class="t">Development of Low Cost Autonomous-Driving Delivery Robot System Using SLAM Technology.</span>
-        <span class="a">Donghoon Lee, <b>Jehyeon Park</b>, and Kyunghoon Jung.</span>
-        <span class="v">IEMEK Journal of Embedded Systems and Applications, vol. 18, no. 5, pp. 249–257, 2023 (in Korean; published as Jehyun Park).</span>
-        <a href="https://doi.org/10.14372/IEMEK.2023.18.5.249">DOI</a>
-      </li>
-    </ol>
+    <h2>Projects</h2>
+    <div class="proj">
+      <div class="entry">
+        <span class="proj-title">Real-Time NMPC for a 3-DoF Upper-Limb Exoskeleton</span><span class="when">2025 to present</span>
+        <span class="where">M.S. research, GIST</span>
+      </div>
+      <ul>
+        <li>Generated dynamically feasible reference trajectories by direct collocation.</li>
+        <li>Implemented real-time nonlinear MPC on embedded hardware, with low-level torque-control firmware over CAN.</li>
+        <li>Designed a task-phase reference that pauses while the arm is held and resumes afterward (RiTA 2026).</li>
+      </ul>
+    </div>
   </section>
 
   <section>
@@ -146,6 +159,58 @@
       <span>2022 Summer Undergraduate Research Program (UROP), Kookmin University</span><span class="when">Jul. 2022 to Aug. 2022</span>
       <span class="where">Design of a Dynamic Walking Control System for a Small Humanoid Robot (Team KUDOS)</span>
     </div>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="entry">
+      <span>M.S., Mechanical and Robotics Engineering</span><span class="when">2025 to Feb. 2027</span>
+      <span class="where">Gwangju Institute of Science and Technology (GIST), Gwangju, Korea</span>
+      <span class="where">Thesis: Real-Time NMPC with a Task-Phase-Parameterized Reference for Disturbance-Resilient Upper-Limb Exoskeleton Assistance</span>
+    </div>
+    <div class="entry">
+      <span>B.S., Mechanical Engineering</span><span class="when">2018 to 2024</span>
+      <span class="where">Kookmin University, Seoul, Korea</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Publications</h2>
+
+    <h3>Journal Articles</h3>
+    <ol>
+      <li data-n="J1">
+        <span class="t">Development of Low Cost Autonomous-Driving Delivery Robot System Using SLAM Technology.</span>
+        <span class="a">Donghoon Lee, <b>Jehyeon Park</b>, and Kyunghoon Jung.</span>
+        <span class="v">IEMEK Journal of Embedded Systems and Applications, vol. 18, no. 5, pp. 249–257, 2023 (in Korean; published as Jehyun Park).</span>
+        <a href="https://doi.org/10.14372/IEMEK.2023.18.5.249">DOI</a>
+      </li>
+    </ol>
+
+    <h3>International Conference Papers</h3>
+    <ol>
+      <li data-n="C1">
+        <span class="t">Real-Time NMPC with a Task-Phase-Parameterized Reference for Disturbance-Resilient Upper-Limb Exoskeleton Assistance.</span>
+        <span class="a"><b>Jehyeon Park</b> and Pilwon Hur.</span>
+        <span class="v">International Conference on Robot Intelligence Technology and Applications (RiTA 2026), Daejeon, Korea, Dec. 2026.</span>
+      </li>
+    </ol>
+
+    <h3>Domestic Conference Presentations</h3>
+    <ol>
+      <li data-n="D2">
+        <span class="t">Multi-Waypoint ADL Trajectory Optimization and Backtracking-Based Selection for a 3-DoF Upper-Limb Rehabilitation Exoskeleton.</span>
+        <span class="a"><b>Jehyeon Park</b> and Pilwon Hur.</span>
+        <span class="v">Proc. 41st ICROS Annual Conference, pp. 209–210, Jul. 2026 (in Korean).</span>
+        <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12952249">DBpia</a>
+      </li>
+      <li data-n="D1">
+        <span class="t">Design and Trajectory Tracking Control of a Customizable Active Prosthesis Leg.</span>
+        <span class="a">Myeongju Cha, Hyeon Cho, Laeheon Kim, <b>Jehyeon Park</b>, and Pilwon Hur.</span>
+        <span class="v">Proc. 40th ICROS Annual Conference, pp. 209–210, Jun. 2025 (in Korean).</span>
+        <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12313252">DBpia</a>
+      </li>
+    </ol>
   </section>
 
   <section>
