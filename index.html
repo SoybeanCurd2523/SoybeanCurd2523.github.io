@@ -51,9 +51,9 @@
     section { border-top: 1px solid var(--line); padding-top: 28px; }
     section + section { margin-top: 44px; }
 
-    .edu { display: grid; grid-template-columns: 1fr auto; gap: 0 24px; margin: 0 0 12px; }
-    .edu .when { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
-    .edu .where { grid-column: 1 / -1; color: var(--muted); font-style: italic; }
+    .entry { display: grid; grid-template-columns: 1fr auto; gap: 0 24px; margin: 0 0 12px; }
+    .entry .when { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .entry .where { grid-column: 1 / -1; color: var(--muted); font-style: italic; }
 
     ol { list-style: none; margin: 0; padding: 0; counter-reset: pub 5; }
     ol li { counter-increment: pub -1; position: relative; padding-left: 40px; margin-bottom: 22px; }
@@ -73,7 +73,7 @@
     @media (max-width: 600px) {
       .page { padding-top: 56px; }
       h1 { font-size: 2.2rem; }
-      .edu { grid-template-columns: 1fr; }
+      .entry { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -88,11 +88,11 @@
 
   <section>
     <h2>Education</h2>
-    <div class="edu">
+    <div class="entry">
       <span>M.S., Mechanical and Robotics Engineering</span><span class="when">2025 to present</span>
       <span class="where">Gwangju Institute of Science and Technology (GIST), Gwangju, Korea</span>
     </div>
-    <div class="edu">
+    <div class="entry">
       <span>B.S., Mechanical Engineering</span><span class="when">2018 to 2024</span>
       <span class="where">Kookmin University, Seoul, Korea</span>
     </div>
@@ -125,6 +125,51 @@
         <a href="https://doi.org/10.14372/IEMEK.2023.18.5.249">DOI</a>
       </li>
     </ol>
+  </section>
+
+  <section>
+    <h2>Teaching and Experience</h2>
+    <div class="entry">
+      <span>Teaching Assistant, MC3215 Mechanical Signals and Systems</span><span class="when">Spring 2026</span>
+      <span class="where">Gwangju Institute of Science and Technology (GIST)</span>
+    </div>
+    <div class="entry">
+      <span>GIST and Samsung Electronics Motor Bootcamp</span><span class="when">2025, 2026</span>
+      <span class="where">Instructor, Feb. 2026: lectures and hands-on sessions on motor modeling, CAN communication, and motor control</span>
+      <span class="where">Teaching Assistant, Feb. 2025</span>
+    </div>
+    <div class="entry">
+      <span>Summer Research Intern</span><span class="when">Jun. 2023 to Jul. 2023</span>
+      <span class="where">Department of Robotics and Mechatronics Engineering, DGIST</span>
+    </div>
+    <div class="entry">
+      <span>2022 Summer Undergraduate Research Program (UROP), Kookmin University</span><span class="when">Jul. 2022 to Aug. 2022</span>
+      <span class="where">Design of a Dynamic Walking Control System for a Small Humanoid Robot (Team KUDOS)</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Honors and Awards</h2>
+    <div class="entry">
+      <span>Research Assistant Scholarship</span><span class="when">Dec. 2025</span>
+      <span class="where">Department of Mechanical and Robotics Engineering, GIST</span>
+    </div>
+    <div class="entry">
+      <span>Silver Prize, KMU Capstone Design Competition (Prototype, Major Division)</span><span class="when">Nov. 2022</span>
+      <span class="where">Marine exploration robot, Kookmin University</span>
+    </div>
+    <div class="entry">
+      <span>Special Prize, 8th Okinawa Marine Robot Competition (ROV Division)</span><span class="when">Nov. 2022</span>
+      <span class="where">Okinawa Marine Robot Competition Executive Committee</span>
+    </div>
+    <div class="entry">
+      <span>2nd Place, RoboCup Korea Open 2022 (Soccer Humanoid)</span><span class="when">Jun. 2022</span>
+      <span class="where">Korea Institute of Robotics and Technology Convergence</span>
+    </div>
+    <div class="entry">
+      <span>2nd Place, RoboCup Korea Open 2019 (Humanoid Soccer Kid)</span><span class="when">Feb. 2019</span>
+      <span class="where">Korea Institute of Robotics and Technology Convergence</span>
+    </div>
   </section>
 
   <footer>Last updated: December 2026</footer>
