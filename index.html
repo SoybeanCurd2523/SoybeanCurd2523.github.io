@@ -1,8 +1,133 @@
 <!doctype html>
-<html lang="ko">
-<head><meta charset="utf-8"><title>Jehyeon Park</title></head>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jehyeon Park</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fbfaf6;
+      --text: #1d1b18;
+      --muted: #67625a;
+      --line: #dcd7cc;
+      --accent: #9b1c1c;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #171512;
+        --text: #ebe6dc;
+        --muted: #a69f93;
+        --line: #36322b;
+        --accent: #e58a7c;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Source Serif 4", Georgia, "Times New Roman", serif;
+      font-size: 18px;
+      line-height: 1.65;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+
+    .page { max-width: 720px; margin: 0 auto; padding: 88px 20px 72px; }
+
+    header { margin-bottom: 56px; }
+    h1 { margin: 0 0 12px; font-size: 2.8rem; font-weight: 600; letter-spacing: -0.01em; line-height: 1.15; }
+    header p { margin: 0; color: var(--muted); }
+    header .mail { margin-top: 14px; color: var(--text); }
+
+    h2 {
+      margin: 0 0 18px;
+      font-size: 1.4rem;
+      font-weight: 600;
+      color: var(--accent);
+    }
+    section { border-top: 1px solid var(--line); padding-top: 28px; }
+    section + section { margin-top: 44px; }
+
+    .edu { display: grid; grid-template-columns: 1fr auto; gap: 0 24px; margin: 0 0 12px; }
+    .edu .when { color: var(--muted); font-variant-numeric: tabular-nums; white-space: nowrap; }
+    .edu .where { grid-column: 1 / -1; color: var(--muted); font-style: italic; }
+
+    ol { list-style: none; margin: 0; padding: 0; counter-reset: pub 5; }
+    ol li { counter-increment: pub -1; position: relative; padding-left: 40px; margin-bottom: 22px; }
+    ol li::before {
+      content: "[" counter(pub) "]";
+      position: absolute; left: 0; top: 0;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .t, .a, .v { display: block; }
+    .t { font-weight: 600; }
+    .a b { font-weight: 700; }
+    .v { font-style: italic; color: var(--muted); }
+
+    footer { margin-top: 64px; color: var(--muted); font-size: 0.85rem; }
+
+    @media (max-width: 600px) {
+      .page { padding-top: 56px; }
+      h1 { font-size: 2.2rem; }
+      .edu { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
 <body>
-  <h1>Jehyeon Park</h1>
-  <p>M.S. student, GIST</p>
+<div class="page">
+  <header>
+    <h1>Jehyeon Park</h1>
+    <p>M.S. student, Department of Mechanical and Robotics Engineering</p>
+    <p>Gwangju Institute of Science and Technology (GIST), Republic of Korea</p>
+    <p class="mail">jehyeon3714 [at] gm.gist.ac.kr</p>
+  </header>
+
+  <section>
+    <h2>Education</h2>
+    <div class="edu">
+      <span>M.S., Mechanical and Robotics Engineering</span><span class="when">2025 to present</span>
+      <span class="where">Gwangju Institute of Science and Technology (GIST), Gwangju, Korea</span>
+    </div>
+    <div class="edu">
+      <span>B.S., Mechanical Engineering</span><span class="when">2018 to 2024</span>
+      <span class="where">Kookmin University, Seoul, Korea</span>
+    </div>
+  </section>
+
+  <section>
+    <h2>Publications</h2>
+    <ol>
+      <li>
+        <span class="t">Real-Time NMPC with a Task-Phase-Parameterized Reference for Disturbance-Resilient Upper-Limb Exoskeleton Assistance.</span>
+        <span class="a"><b>Jehyeon Park</b> and Pilwon Hur.</span>
+        <span class="v">International Conference on Robot Intelligence Technology and Applications (RiTA 2026), Daejeon, Korea, Dec. 2026.</span>
+      </li>
+      <li>
+        <span class="t">Multi-Waypoint ADL Trajectory Optimization and Backtracking-Based Selection for a 3-DoF Upper-Limb Rehabilitation Exoskeleton.</span>
+        <span class="a"><b>Jehyeon Park</b> and Pilwon Hur.</span>
+        <span class="v">Proc. 41st ICROS Annual Conference, pp. 209–210, Jul. 2026 (in Korean).</span>
+        <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12952249">DBpia</a>
+      </li>
+      <li>
+        <span class="t">Design and Trajectory Tracking Control of a Customizable Active Prosthesis Leg.</span>
+        <span class="a">Myeongju Cha, Hyeon Cho, Laeheon Kim, <b>Jehyeon Park</b>, and Pilwon Hur.</span>
+        <span class="v">Proc. 40th ICROS Annual Conference, pp. 209–210, Jun. 2025 (in Korean).</span>
+        <a href="https://www.dbpia.co.kr/journal/articleDetail?nodeId=NODE12313252">DBpia</a>
+      </li>
+      <li>
+        <span class="t">Development of Low Cost Autonomous-Driving Delivery Robot System Using SLAM Technology.</span>
+        <span class="a">Donghoon Lee, <b>Jehyeon Park</b>, and Kyunghoon Jung.</span>
+        <span class="v">IEMEK Journal of Embedded Systems and Applications, vol. 18, no. 5, pp. 249–257, 2023 (in Korean; published as Jehyun Park).</span>
+        <a href="https://doi.org/10.14372/IEMEK.2023.18.5.249">DOI</a>
+      </li>
+    </ol>
+  </section>
+
+  <footer>Last updated: December 2026</footer>
+</div>
 </body>
 </html>
