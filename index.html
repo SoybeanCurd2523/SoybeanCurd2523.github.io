@@ -110,18 +110,20 @@
     <p class="tagline">Robotics control engineer working on real-time nonlinear MPC, trajectory optimization, and embedded deployment on robot hardware.</p>
     <p>M.S. student (graduating Feb. 2027), Department of Mechanical and Robotics Engineering</p>
     <p>Gwangju Institute of Science and Technology (GIST), Republic of Korea</p>
-    <p class="mail"><a href="mailto:jehyeon3714@gm.gist.ac.kr">jehyeon3714@gm.gist.ac.kr</a><a href="https://www.linkedin.com/in/jehyeon-park/">LinkedIn</a></p>
+    <p class="mail"><a href="mailto:super3714@naver.com">super3714@naver.com</a><a href="https://www.linkedin.com/in/jehyeon-park/">LinkedIn</a></p>
   </header>
 
   <section>
     <h2>Skills</h2>
     <dl class="skills">
       <dt>Control</dt>
-      <dd>Nonlinear MPC, trajectory optimization, physics simulation</dd>
+      <dd>Nonlinear MPC (acados), trajectory optimization (CasADi, IPOPT), rigid-body dynamics (Pinocchio)</dd>
       <dt>Programming</dt>
       <dd>C, C++, Python</dd>
-      <dt>Hardware</dt>
-      <dd>Embedded real-time control, CAN communication, BLDC motor control</dd>
+      <dt>Embedded</dt>
+      <dd>NVIDIA Jetson (PREEMPT_RT Linux), Arduino Portenta H7, CAN FD, BLDC torque control</dd>
+      <dt>Simulation</dt>
+      <dd>MuJoCo</dd>
     </dl>
   </section>
 
@@ -133,8 +135,9 @@
         <span class="where">M.S. research, GIST</span>
       </div>
       <ul>
-        <li>Generated dynamically feasible reference trajectories by direct collocation.</li>
-        <li>Implemented real-time nonlinear MPC on embedded hardware, with low-level torque-control firmware over CAN.</li>
+        <li>Generated dynamically feasible reference trajectories by direct collocation (CasADi, IPOPT, Pinocchio).</li>
+        <li>Implemented a 100&nbsp;Hz nonlinear MPC (acados, SQP-RTI) on an NVIDIA Jetson, with a 1&nbsp;kHz torque-control loop on a Portenta H7 over CAN FD.</li>
+        <li>Tested trajectory tracking and hold disturbances on the physical 3-DoF exoskeleton.</li>
         <li>Designed a task-phase reference that pauses while the arm is held and resumes afterward (RiTA 2026).</li>
       </ul>
     </div>
@@ -143,13 +146,13 @@
   <section>
     <h2>Teaching and Experience</h2>
     <div class="entry">
-      <span>Teaching Assistant, MC3215 Mechanical Signals and Systems</span><span class="when">Spring 2026</span>
-      <span class="where">Gwangju Institute of Science and Technology (GIST)</span>
-    </div>
-    <div class="entry">
       <span>GIST and Samsung Electronics Motor Bootcamp</span><span class="when">2025, 2026</span>
       <span class="where">Instructor, Feb. 2026: lectures and hands-on sessions on motor modeling, CAN communication, and motor control</span>
       <span class="where">Teaching Assistant, Feb. 2025</span>
+    </div>
+    <div class="entry">
+      <span>Teaching Assistant, MC3215 Mechanical Signals and Systems</span><span class="when">Spring 2026</span>
+      <span class="where">Gwangju Institute of Science and Technology (GIST)</span>
     </div>
     <div class="entry">
       <span>Summer Research Intern</span><span class="when">Jun. 2023 to Jul. 2023</span>
@@ -192,7 +195,7 @@
       <li data-n="C1">
         <span class="t">Real-Time NMPC with a Task-Phase-Parameterized Reference for Disturbance-Resilient Upper-Limb Exoskeleton Assistance.</span>
         <span class="a"><b>Jehyeon Park</b> and Pilwon Hur.</span>
-        <span class="v">International Conference on Robot Intelligence Technology and Applications (RiTA 2026), Daejeon, Korea, Dec. 2026.</span>
+        <span class="v">International Conference on Robot Intelligence Technology and Applications (RiTA 2026), Daejeon, Korea, Dec. 2026. Oral presentation.</span>
       </li>
     </ol>
 
